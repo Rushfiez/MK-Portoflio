@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mohammed Khan | Portfolio</title>
+    <link rel="icon" type="image/png" href="img/Logo-Photoroom.png">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800&family=Josefin+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <!-- Ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0F766E',
+                        secondary: '#14B8A6',
+                        cta: '#0369A1',
+                        background: '#F0FDFA',
+                        text: '#134E4A',
+                        'text-muted': '#334155',
+                    },
+                    fontFamily: {
+                        heading: ['Cinzel', 'serif'],
+                        body: ['Josefin Sans', 'sans-serif'],
+                    },
+                    spacing: {
+                        '128': '32rem',
+                    },
+                    fontSize: {
+                        'huge': 'clamp(3rem, 10vw, 12rem)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glass-card {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
+
+        .text-stroke {
+            -webkit-text-stroke: 1px rgba(15, 118, 110, 0.2);
+            color: transparent;
+        }
+
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .hover-lift:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+
+<body class="bg-background text-text font-body antialiased selection:bg-primary selection:text-white">
+
+    <!-- Navigation -->
+    <nav
+        class="fixed w-full z-50 transition-all duration-300 top-0 py-6 px-6 md:px-12 flex justify-between items-center glass-card border-none bg-white/50 backdrop-blur-md">
+        <a href="#" class="font-heading font-bold text-2xl tracking-widest text-primary">
+            <img src="img/Logo-Photoroom.png" alt="Mohammed Khan Logo" class="h-16 w-auto object-contain">
+        </a>
+
+        <div class="hidden md:flex space-x-8 text-sm font-semibold tracking-wider uppercase text-text/80">
+            <a href="#services" class="hover:text-primary transition-colors">Services</a>
+            <a href="#work" class="hover:text-primary transition-colors">Select Work</a>
+            <a href="#real-estate" class="hover:text-primary transition-colors">Real Estate</a>
+            <a href="#business" class="hover:text-primary transition-colors">Management</a>
+            <a href="#contact" class="hover:text-primary transition-colors">Contact</a>
+        </div>
+
+        <a href="#contact"
+            class="hidden md:inline-block px-6 py-2 border border-primary text-primary font-bold text-xs uppercase tracking-widest hover:bg-primary hover:text-white transition-all rounded-full">
+            Let's Talk
+        </a>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" class="md:hidden text-3xl text-primary cursor-pointer">
+            <ion-icon name="menu-outline"></ion-icon>
+        </button>
+
+        <!-- Mobile Menu Dropdown -->
+        <div id="mobile-menu"
+            class="absolute top-full left-0 w-full bg-white/95 backdrop-blur-xl border-t border-gray-100 hidden flex-col shadow-2xl transition-all duration-300 origin-top transform scale-y-0 opacity-0">
+            <div class="flex flex-col p-6 space-y-4 text-center">
+                <a href="#services"
+                    class="mobile-link text-lg font-bold text-text hover:text-primary py-2 border-b border-gray-50">Services</a>
+                <a href="#work"
+                    class="mobile-link text-lg font-bold text-text hover:text-primary py-2 border-b border-gray-50">Select
+                    Work</a>
+                <a href="#real-estate"
+                    class="mobile-link text-lg font-bold text-text hover:text-primary py-2 border-b border-gray-50">Real
+                    Estate</a>
+                <a href="#business"
+                    class="mobile-link text-lg font-bold text-text hover:text-primary py-2 border-b border-gray-50">Management</a>
+                <a href="#contact" class="mobile-link text-lg font-bold text-text hover:text-primary py-2">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header
+        class="min-h-screen flex flex-col justify-center items-start px-6 md:px-12 pt-40 md:pt-32 relative overflow-hidden">
+        <!-- Abstract Background Shape -->
+        <div class="absolute -top-20 -right-20 w-96 h-96 bg-secondary/10 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-20 left-20 w-72 h-72 bg-cta/10 rounded-full blur-3xl"></div>
+
+        <div class="max-w-5xl relative z-10">
+            <p class="font-bold tracking-[0.2em] text-cta uppercase mb-4 animate-fade-in-up">Hello, I'm Mohammed Khan
+            </p>
+            <h1 class="font-heading font-black text-huge leading-[0.9] text-primary mb-8 tracking-tighter">
+                DESIGN <br> <span class="text-stroke text-text/10">REALTY</span> <br> MANAGE
+            </h1>
+            <p
+                class="text-lg md:text-xl text-text-muted max-w-2xl leading-relaxed mb-12 border-l-4 border-secondary pl-6">
+                Bridging the gap between <strong>Web Technologies</strong>, <strong>Real Estate Imagery</strong>, and
+                <strong>Strategic Business Management</strong>. I build brands, capture spaces, and optimize operations.
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4">
+                <a href="#work"
+                    class="px-8 py-4 bg-primary text-white font-heading font-bold tracking-widest uppercase hover:bg-opacity-90 transition-all shadow-lg hover:shadow-primary/30 flex items-center justify-center gap-2">
+                    View Portfolio <ion-icon name="arrow-forward-outline"></ion-icon>
+                </a>
+                <a href="#contact"
+                    class="px-8 py-4 border border-primary text-primary font-heading font-bold tracking-widest uppercase hover:bg-primary/5 transition-all flex items-center justify-center">
+                    Contact Me
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Services Section -->
+    <section id="services" class="py-24 px-6 md:px-12 bg-white relative">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="font-heading text-4xl md:text-5xl font-bold text-primary mb-16 text-center">Core Expertise</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div
+                    class="group p-8 border border-gray-100 bg-background hover:bg-white transition-all duration-300 hover:shadow-xl rounded-2xl relative overflow-hidden">
+                    <div
+                        class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity text-8xl text-primary">
+                        <ion-icon name="code-slash-outline"></ion-icon>
+                    </div>
+                    <div
+                        class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary text-2xl mb-6">
+                        <ion-icon name="laptop-outline"></ion-icon>
+                    </div>
+                    <h3 class="font-heading text-2xl font-bold mb-4 text-text">Web Dev & Design</h3>
+                    <p class="text-text-muted leading-relaxed">
+                        Custom websites built with modern technologies. Focus on responsive layouts, aesthetic UI/UX,
+                        and high-performance code.
+                    </p>
+                    <ul class="mt-6 space-y-2 text-sm text-text/70">
+                        <li class="flex items-center gap-2"><ion-icon name="checkmark-circle-outline"
+                                class="text-secondary"></ion-icon> Frontend Development</li>
+                        <li class="flex items-center gap-2"><ion-icon name="checkmark-circle-outline"
+                                class="text-secondary"></ion-icon> UI/UX Prototyping</li>
+                        <li class="flex items-center gap-2"><ion-icon name="checkmark-circle-outline"
+                                class="text-secondary"></ion-icon> Graphic Assets</li>
+                    </ul>
+                </div>
+
+                <!-- Service 2 -->
+                <div
+                    class="group p-8 border border-gray-100 bg-background hover:bg-white transition-all duration-300 hover:shadow-xl rounded-2xl relative overflow-hidden">
+                    <div
+                        class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity text-8xl text-primary">
+                        <ion-icon name="camera-outline"></ion-icon>
+                    </div>
+                    <div
+                        class="w-12 h-12 bg-secondary/10 rounded-full flex items-center justify-center text-secondary text-2xl mb-6">
+                        <ion-icon name="home-outline"></ion-icon>
+                    </div>
+                    <h3 class="font-heading text-2xl font-bold mb-4 text-text">Real Estate Media</h3>
+                    <p class="text-text-muted leading-relaxed">
+                        High-end photography and graphic editing for real estate listings. Editing, color correction,
+                        and virtual staging.
+                    </p>
+                    <ul class="mt-6 space-y-2 text-sm text-text/70">
+                        <li class="flex items-center gap-2"><ion-icon name="checkmark-circle-outline"
+                                class="text-secondary"></ion-icon> HDR Photography</li>
+                        <li class="flex items-center gap-2"><ion-icon name="checkmark-circle-outline"
+                                class="text-secondary"></ion-icon> Image Retouching</li>
+                        <li class="flex items-center gap-2"><ion-icon name="checkmark-circle-outline"
+                                class="text-secondary"></ion-icon> Virtual Tours</li>
+                    </ul>
+                </div>
+
+                <!-- Service 3 -->
+                <div
+                    class="group p-8 border border-gray-100 bg-background hover:bg-white transition-all duration-300 hover:shadow-xl rounded-2xl relative overflow-hidden">
+                    <div
+                        class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity text-8xl text-primary">
+                        <ion-icon name="briefcase-outline"></ion-icon>
+                    </div>
+                    <div
+                        class="w-12 h-12 bg-cta/10 rounded-full flex items-center justify-center text-cta text-2xl mb-6">
+                        <ion-icon name="stats-chart-outline"></ion-icon>
+                    </div>
+                    <h3 class="font-heading text-2xl font-bold mb-4 text-text">Business Management</h3>
+                    <p class="text-text-muted leading-relaxed">
+                        Strategic oversight and operational management involving project coordination, resource
+                        allocation, and process optimization.
+                    </p>
+                    <ul class="mt-6 space-y-2 text-sm text-text/70">
+                        <li class="flex items-center gap-2"><ion-icon name="checkmark-circle-outline"
+                                class="text-secondary"></ion-icon> Project Coordination</li>
+                        <li class="flex items-center gap-2"><ion-icon name="checkmark-circle-outline"
+                                class="text-secondary"></ion-icon> Operations Strategy</li>
+                        <li class="flex items-center gap-2"><ion-icon name="checkmark-circle-outline"
+                                class="text-secondary"></ion-icon> Team Leadership</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section (Web & Graphics) -->
+    <section id="work" class="py-24 px-6 md:px-12 bg-background">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-16">
+                <div>
+                    <h2 class="font-heading text-4xl md:text-5xl font-bold text-primary mb-4">Selected Works</h2>
+                    <p class="text-text-muted">Web Design & Graphic Projects</p>
+                </div>
+                <a href="#"
+                    class="hidden md:flex items-center gap-2 text-primary font-bold uppercase tracking-widest hover:translate-x-2 transition-transform">
+                    View All <ion-icon name="arrow-forward"></ion-icon>
+                </a>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Project 1 -->
+                <a href="https://geonetic.netlify.app/" target="_blank"
+                    class="group relative aspect-[4/3] overflow-hidden rounded-xl cursor-pointer block">
+                    <img src="img/web-project.png" alt="Web Project"
+                        class="object-cover w-full h-full group-hover:scale-110 transition-transform duration-700">
+                    <div
+                        class="absolute inset-x-0 bottom-0 p-8 bg-gradient-to-t from-black/80 to-transparent translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                        <p class="text-secondary text-sm font-bold uppercase tracking-wider mb-2">Web Design</p>
+                        <h3 class="text-white font-heading text-2xl font-bold">Digital Agency</h3>
+                    </div>
+                </a>
+                <!-- Project 2 -->
+                <div class="group relative aspect-[4/3] overflow-hidden rounded-xl cursor-pointer">
+                    <img src="img/new/brand.jpeg" alt="Graphic Design"
+                        class="object-cover w-full h-full group-hover:scale-110 transition-transform duration-700">
+                    <div
+                        class="absolute inset-x-0 bottom-0 p-8 bg-gradient-to-t from-black/80 to-transparent translate-y-4 group-hover:translate-y-0 transition-transform duration-300">
+                        <p class="text-secondary text-sm font-bold uppercase tracking-wider mb-2">Branding</p>
+                        <h3 class="text-white font-heading text-2xl font-bold">Visual Identity</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Real Estate Section -->
+    <section id="real-estate" class="py-24 px-6 md:px-12 bg-text text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10"
+            style="background-image: url('https://www.transparenttextures.com/patterns/cubes.png');"></div>
+
+        <div class="max-w-7xl mx-auto relative z-10">
+            <div class="text-center mb-16">
+                <span class="text-secondary font-bold tracking-[0.3em] uppercase block mb-4">Property Visuals</span>
+                <h2 class="font-heading text-4xl md:text-6xl font-black mb-6">Real Estate Imaging</h2>
+                <p class="text-white/60 max-w-2xl mx-auto">Enhancing property appeal through high-dynamic-range
+                    photography and expert retouching.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- SLIDER 4: LUXURY INTERIOR (Replaced Static Image) -->
+                <div
+                    class="col-span-1 md:col-span-2 h-full min-h-[300px] relative rounded-lg overflow-hidden group select-none shadow-2xl border border-white/10 comparison-container">
+                    <img src="img/after.png" alt="After"
+                        class="absolute inset-0 w-full h-full object-cover object-center">
+                    <img src="img/before.png" alt="Before"
+                        class="comparison-image absolute inset-0 w-full h-full object-cover object-center"
+                        style="clip-path: inset(0 50% 0 0);">
+
+                    <div
+                        class="absolute top-4 left-4 bg-black/60 backdrop-blur-md px-3 py-1 rounded text-xs font-bold tracking-widest text-white/80 z-20">
+                        BEFORE</div>
+                    <div
+                        class="absolute top-4 right-4 bg-primary/90 backdrop-blur-md px-3 py-1 rounded text-xs font-bold tracking-widest text-white z-20">
+                        AFTER</div>
+
+                    <div class="slider-line absolute inset-y-0 bg-white w-1 z-10 pointer-events-none shadow-[0_0_20px_rgba(0,0,0,0.5)]"
+                        style="left: 50%;">
+                        <div
+                            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 bg-white rounded-full flex items-center justify-center shadow-xl text-primary text-xl cursor-ew-resize">
+                            <ion-icon name="code-working-outline"></ion-icon>
+                        </div>
+                    </div>
+
+                    <input type="range" min="0" max="100" value="50"
+                        class="absolute inset-0 w-full h-full opacity-0 z-30 cursor-ew-resize"
+                        oninput="updateSlider(this)">
+                </div>
+                <div
+                    class="col-span-1 aspect-[4/3] md:aspect-auto bg-gray-800 rounded-lg overflow-hidden group relative">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&q=80&w=1000"
+                        alt="Exterior"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 opacity-80 group-hover:opacity-100">
+                    <div class="absolute bottom-4 left-4">
+                        <span
+                            class="px-3 py-1 bg-white/10 backdrop-blur text-xs uppercase tracking-widest font-bold">Exterior</span>
+                    </div>
+                </div>
+                <!-- Before/After Comparison Slider -->
+                <!-- SLIDER 1: BEDROOM -->
+                <div
+                    class="col-span-1 md:col-span-3 h-[400px] md:h-[500px] max-w-xl mx-auto w-full relative rounded-lg overflow-hidden group select-none shadow-2xl border border-white/10 comparison-container">
+                    <div class="absolute top-4 left-0 right-0 text-center z-30 pointer-events-none"><span
+                            class="bg-black/50 backdrop-blur px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest text-white">Bedroom</span>
+                    </div>
+
+                    <img src="img/After_Badroom.png" alt="After"
+                        class="absolute inset-0 w-full h-full object-cover object-center">
+                    <img src="img/before_Badroom.jpg" alt="Before"
+                        class="comparison-image absolute inset-0 w-full h-full object-cover object-center"
+                        style="clip-path: inset(0 50% 0 0);">
+
+                    <div
+                        class="absolute top-4 left-4 bg-black/60 backdrop-blur-md px-3 py-1 rounded text-xs font-bold tracking-widest text-white/80 z-20">
+                        BEFORE</div>
+                    <div
+                        class="absolute top-4 right-4 bg-primary/90 backdrop-blur-md px-3 py-1 rounded text-xs font-bold tracking-widest text-white z-20">
+                        AFTER</div>
+
+                    <div class="slider-line absolute inset-y-0 bg-white w-1 z-10 pointer-events-none shadow-[0_0_20px_rgba(0,0,0,0.5)]"
+                        style="left: 50%;">
+                        <div
+                            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 bg-white rounded-full flex items-center justify-center shadow-xl text-primary text-xl cursor-ew-resize">
+                            <ion-icon name="code-working-outline"></ion-icon>
+                        </div>
+                    </div>
+
+                    <input type="range" min="0" max="100" value="50"
+                        class="absolute inset-0 w-full h-full opacity-0 z-30 cursor-ew-resize"
+                        oninput="updateSlider(this)">
+                </div>
+
+                <!-- SLIDER 2: LIVING ROOM (Placeholder) -->
+                <div
+                    class="col-span-1 md:col-span-3 h-[400px] md:h-[500px] max-w-xl mx-auto w-full relative rounded-lg overflow-hidden group select-none shadow-2xl border border-white/10 comparison-container mt-8">
+                    <div class="absolute top-4 left-0 right-0 text-center z-30 pointer-events-none"><span
+                            class="bg-black/50 backdrop-blur px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest text-white">Living
+                            Room</span></div>
+
+                    <img src="img/after_Livingroom.png" alt="After"
+                        class="absolute inset-0 w-full h-full object-cover object-center">
+                    <img src="img/before_Livingroom.jpg" alt="Before"
+                        class="comparison-image absolute inset-0 w-full h-full object-cover object-center"
+                        style="clip-path: inset(0 50% 0 0);">
+
+                    <div
+                        class="absolute top-4 left-4 bg-black/60 backdrop-blur-md px-3 py-1 rounded text-xs font-bold tracking-widest text-white/80 z-20">
+                        BEFORE</div>
+                    <div
+                        class="absolute top-4 right-4 bg-primary/90 backdrop-blur-md px-3 py-1 rounded text-xs font-bold tracking-widest text-white z-20">
+                        AFTER</div>
+
+                    <div class="slider-line absolute inset-y-0 bg-white w-1 z-10 pointer-events-none shadow-[0_0_20px_rgba(0,0,0,0.5)]"
+                        style="left: 50%;">
+                        <div
+                            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 bg-white rounded-full flex items-center justify-center shadow-xl text-primary text-xl cursor-ew-resize">
+                            <ion-icon name="code-working-outline"></ion-icon>
+                        </div>
+                    </div>
+
+                    <input type="range" min="0" max="100" value="50"
+                        class="absolute inset-0 w-full h-full opacity-0 z-30 cursor-ew-resize"
+                        oninput="updateSlider(this)">
+                </div>
+
+                <!-- SLIDER 3: BATHROOM -->
+                <div
+                    class="col-span-1 md:col-span-3 h-[400px] md:h-[500px] max-w-xl mx-auto w-full relative rounded-lg overflow-hidden group select-none shadow-2xl border border-white/10 comparison-container mt-8">
+                    <div class="absolute top-4 left-0 right-0 text-center z-30 pointer-events-none"><span
+                            class="bg-black/50 backdrop-blur px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest text-white">Bathroom</span>
+                    </div>
+
+                    <img src="img/After_bathroom.png" alt="After"
+                        class="absolute inset-0 w-full h-full object-cover object-center">
+                    <img src="img/before_bathroom.jpg" alt="Before"
+                        class="comparison-image absolute inset-0 w-full h-full object-cover object-center"
+                        style="clip-path: inset(0 50% 0 0);">
+
+                    <div
+                        class="absolute top-4 left-4 bg-black/60 backdrop-blur-md px-3 py-1 rounded text-xs font-bold tracking-widest text-white/80 z-20">
+                        BEFORE</div>
+                    <div
+                        class="absolute top-4 right-4 bg-primary/90 backdrop-blur-md px-3 py-1 rounded text-xs font-bold tracking-widest text-white z-20">
+                        AFTER</div>
+
+                    <div class="slider-line absolute inset-y-0 bg-white w-1 z-10 pointer-events-none shadow-[0_0_20px_rgba(0,0,0,0.5)]"
+                        style="left: 50%;">
+                        <div
+                            class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 bg-white rounded-full flex items-center justify-center shadow-xl text-primary text-xl cursor-ew-resize">
+                            <ion-icon name="code-working-outline"></ion-icon>
+                        </div>
+                    </div>
+
+                    <input type="range" min="0" max="100" value="50"
+                        class="absolute inset-0 w-full h-full opacity-0 z-30 cursor-ew-resize"
+                        oninput="updateSlider(this)">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Business Management Section -->
+    <section id="business" class="py-24 px-6 md:px-12 bg-white">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center gap-16">
+            <div class="w-full md:w-1/2">
+                <div class="relative">
+                    <div class="absolute -inset-4 bg-primary/5 rounded-2xl rotate-3"></div>
+                    <!-- REPLACE THIS IMAGE WITH YOUR OWN: <img src="images/your-photo.jpg" ...> -->
+                    <img id="profile-image" src="img/1770034247472-019c1e43-0150-7643-99f2-d2ce5fe6e7c5.png"
+                        alt="Mohammed Khan"
+                        class="relative rounded-2xl shadow-2xl grayscale transition-all duration-1000">
+                </div>
+            </div>
+            <div class="w-full md:w-1/2">
+                <h2 class="font-heading text-4xl font-bold text-primary mb-6">Management Excellence</h2>
+                <p class="text-text leading-relaxed mb-6">
+                    Beyond creation, I bring structure. My experience in business management ensures that creative
+                    projects are not just beautiful, but viable, timely, and organized.
+                </p>
+
+                <div class="space-y-6">
+                    <div class="flex gap-4">
+                        <div
+                            class="w-12 h-12 flex-shrink-0 bg-background rounded-lg flex items-center justify-center text-primary text-xl font-bold">
+                            01</div>
+                        <div>
+                            <h4 class="font-bold text-lg mb-1">Workflow Optimization</h4>
+                            <p class="text-sm text-text/70">Streamlining processes to save time and reduce overhead.</p>
+                        </div>
+                    </div>
+                    <div class="flex gap-4">
+                        <div
+                            class="w-12 h-12 flex-shrink-0 bg-background rounded-lg flex items-center justify-center text-primary text-xl font-bold">
+                            02</div>
+                        <div>
+                            <h4 class="font-bold text-lg mb-1">Resource Allocation</h4>
+                            <p class="text-sm text-text/70">Maximizing efficiency of both digital and human assets.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer id="contact" class="bg-background border-t border-primary/10 pt-24 pb-12 px-6 md:px-12">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="font-heading text-4xl md:text-5xl font-black text-primary mb-8">Ready to Elevate?</h2>
+            <p class="text-lg text-text-muted mb-12">Whether you need a pixel-perfect website, stunning property photos,
+                or seamless management strategy.</p>
+
+            <!-- Contact Form -->
+            <form id="contact-form" class="max-w-xl mx-auto space-y-6 text-left">
+                <div>
+                    <label for="name"
+                        class="block text-sm font-bold uppercase tracking-widest text-primary mb-2">Name</label>
+                    <input type="text" id="name" name="name" required
+                        class="w-full relative z-10 bg-white border border-gray-200 rounded-lg px-4 py-3 text-gray-900 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors">
+                </div>
+                <div>
+                    <label for="email"
+                        class="block text-sm font-bold uppercase tracking-widest text-primary mb-2">Email</label>
+                    <input type="email" id="email" name="email" required
+                        class="w-full relative z-10 bg-white border border-gray-200 rounded-lg px-4 py-3 text-gray-900 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors">
+                </div>
+                <div>
+                    <label for="phone" class="block text-sm font-bold uppercase tracking-widest text-primary mb-2">Phone
+                        Number</label>
+                    <input type="tel" id="phone" name="phone"
+                        class="w-full relative z-10 bg-white border border-gray-200 rounded-lg px-4 py-3 text-gray-900 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors">
+                </div>
+                <div>
+                    <label for="message"
+                        class="block text-sm font-bold uppercase tracking-widest text-primary mb-2">What's on your
+                        mind?</label>
+                    <textarea id="message" name="message" rows="4" required
+                        class="w-full relative z-10 bg-white border border-gray-200 rounded-lg px-4 py-3 text-gray-900 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors"></textarea>
+                </div>
+
+                <div class="text-center mt-8">
+                    <button type="submit" id="submit-btn"
+                        class="inline-block px-12 py-4 bg-primary text-white font-heading font-bold text-lg tracking-widest uppercase hover:bg-cta transition-colors shadow-xl shadow-primary/20 rounded-lg w-full md:w-auto">
+                        Send Message
+                    </button>
+                    <p id="form-status" class="mt-4 text-sm font-bold hidden"></p>
+                </div>
+            </form>
+
+            <div
+                class="mt-24 flex flex-col md:flex-row justify-center items-center text-sm text-text/50 border-t border-primary/5 pt-8">
+                <p>&copy; Portfolio. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script type="module">
+        // Initialize EmailJS with Keys from .env
+        const publicKey = import.meta.env.VITE_EMAILJS_PUBLIC_KEY;
+        const serviceID = import.meta.env.VITE_EMAILJS_SERVICE_ID;
+        const templateID = import.meta.env.VITE_EMAILJS_TEMPLATE_ID;
+
+        // Debug: Log to see if keys are loaded
+        console.log('EmailJS Config Loaded');
+
+        // Init EmailJS
+        emailjs.init(publicKey);
+
+        // Mobile Menu Toggle logic
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+        let isMenuOpen = false;
+
+        if (menuBtn) {
+            menuBtn.addEventListener('click', () => {
+                isMenuOpen = !isMenuOpen;
+                if (isMenuOpen) {
+                    mobileMenu.classList.remove('hidden');
+                    // Small delay to allow display:flex to apply before transition
+                    setTimeout(() => {
+                        mobileMenu.classList.remove('scale-y-0', 'opacity-0');
+                        menuBtn.innerHTML = '<ion-icon name="close-outline"></ion-icon>';
+                    }, 10);
+                } else {
+                    mobileMenu.classList.add('scale-y-0', 'opacity-0');
+                    menuBtn.innerHTML = '<ion-icon name="menu-outline"></ion-icon>';
+                    setTimeout(() => {
+                        mobileMenu.classList.add('hidden');
+                    }, 300);
+                }
+            });
+        }
+
+        // Close menu when a link is clicked
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                isMenuOpen = false;
+                mobileMenu.classList.add('scale-y-0', 'opacity-0');
+                menuBtn.innerHTML = '<ion-icon name="menu-outline"></ion-icon>';
+                setTimeout(() => {
+                    mobileMenu.classList.add('hidden');
+                }, 300);
+            });
+        });
+
+        // Profile Image Scroll Animation
+        const profileImage = document.getElementById('profile-image');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.remove('grayscale');
+                } else {
+                    // Optional: Add this line if you want it to go back to grayscale when scrolling away
+                    // entry.target.classList.add('grayscale');
+                }
+            });
+        }, { threshold: 0.5 }); // Trigger when 50% of the image is visible
+
+        if (profileImage) {
+            observer.observe(profileImage);
+        }
+
+        // Image Comparison Slider Logic - Generic for multiple instances
+        // Attached to window because this is a module script
+        window.updateSlider = function (input) {
+            const container = input.closest('.comparison-container');
+            const img = container.querySelector('.comparison-image');
+            const line = container.querySelector('.slider-line');
+            if (img && line) {
+                img.style.clipPath = `inset(0 ${100 - input.value}% 0 0)`;
+                line.style.left = input.value + '%';
+            }
+        }
+
+        // EmailJS Form Submission
+        const contactForm = document.getElementById('contact-form');
+        if (contactForm) {
+            contactForm.addEventListener('submit', function (event) {
+                event.preventDefault();
+                const btn = document.getElementById('submit-btn');
+                const status = document.getElementById('form-status');
+
+                btn.innerHTML = 'Sending...';
+                btn.disabled = true;
+
+                emailjs.sendForm(serviceID, templateID, this)
+                    .then(function () {
+                        btn.innerHTML = 'Message Sent!';
+                        btn.classList.add('bg-green-600', 'hover:bg-green-700');
+                        status.innerHTML = 'Thank you! We will get back to you soon.';
+                        status.className = 'mt-4 text-sm font-bold text-green-600 block';
+                        document.getElementById('contact-form').reset();
+                        setTimeout(() => {
+                            btn.innerHTML = 'Send Message';
+                            btn.disabled = false;
+                            btn.classList.remove('bg-green-600', 'hover:bg-green-700');
+                            status.classList.add('hidden');
+                        }, 5000);
+                    }, function (error) {
+                        console.log('FAILED...', error);
+                        btn.innerHTML = 'Error';
+                        status.innerHTML = 'Error: ' + JSON.stringify(error);
+                        status.className = 'mt-4 text-sm font-bold text-red-600 block break-words';
+                        btn.disabled = false;
+                    });
+            });
+        }
+    </script>
+</body>
+
+</html>
